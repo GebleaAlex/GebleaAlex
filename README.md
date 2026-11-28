@@ -1,10 +1,10 @@
 <!-- Header -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:0ea5e9&height=200&section=header&text=Alex%20Geblea&fontSize=64&fontColor=ffffff&fontAlignY=38&desc=Team%20Lead%20%C2%B7%20Full-stack%20Engineer%20%C2%B7%20AI%20workflows&descAlignY=60&descSize=18&animation=fadeIn" width="100%" alt="Alex Geblea · Team Lead · Full-stack Engineer · AI workflows" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:0ea5e9&height=200&section=header&text=Alex%20Geblea&fontSize=64&fontColor=ffffff&fontAlignY=38&desc=Engineering%20Team%20Lead%20%C2%B7%20Full-stack%20Software%20Developer&descAlignY=60&descSize=18&animation=fadeIn" width="100%" alt="Alex Geblea · Engineering Team Lead · Full-stack Software Developer" />
 </div>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=900&color=0EA5E9&center=true&vCenter=true&width=640&lines=Full-stack%2C+from+data+model+to+deploy;Business+automation+and+autonomous+AI+agents;MCP+servers+that+connect+AI+to+your+data;AWS+cloud+setup%2C+from+first+deploy+to+scale;Carbon+accounting+software+in+production" alt="Full-stack, from data model to deploy · Business automation and autonomous AI agents · MCP servers that connect AI to your data · AWS cloud setup, from first deploy to scale · Carbon accounting software in production" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=900&color=0EA5E9&center=true&vCenter=true&width=640&lines=Full-stack%2C+from+data+model+to+deploy;Business+automation+and+autonomous+AI+agents;MCP+servers+that+connect+AI+to+your+data;AWS+cloud+setup%2C+from+first+deploy+to+scale;SaaS+products+running+in+production" alt="Full-stack, from data model to deploy · Business automation and autonomous AI agents · MCP servers that connect AI to your data · AWS cloud setup, from first deploy to scale · SaaS products running in production" />
 </div>
 
 <div align="center">
@@ -17,48 +17,66 @@
 
 ## 👋 About me
 
-I lead the engineering teams at **[CarbonTool](https://carbontool.com)** and **[BuildGreen](https://build-green.eu/)** and still write a lot of the code. I like owning a feature end to end: the data model, the API, the UI, the pipeline that ships it and the monitoring that tells us when it breaks.
+I'm a full-stack software developer and I lead the engineering teams at **[CarbonTool](https://carbontool.com)** and **[BuildGreen](https://build-green.eu/)**. I still write a lot of the code. I like owning a feature end to end: the data model, the API, the UI, the pipeline that ships it and the monitoring that tells us when it breaks.
 
-- 🌱 **Day job:** carbon accounting and green-building software used by companies and project teams, from the database to the cloud it runs on.
-- 🏗️ **Buildings as data:** IFC/BIM models parsed with IfcOpenShell and rendered in the browser with Three.js, plus LCA imports for embodied carbon.
+- 🧱 **Full-stack products:** B2B SaaS platforms in Python and TypeScript, from the database to the cloud they run on.
 - 🤖 **AI that ships:** MCP servers that expose product data to assistants, and Claude agents that triage, research, test and write code under human review.
+- ⚙️ **Automation and data:** manual reporting and data work turned into reliable pipelines, high-precision calculations, and 3D models rendered in the browser.
 - 🧭 **Leading the teams:** planning, Scrum, code review, releases and keeping delivery predictable.
 
 <br/>
 
 ## 🚀 Open source projects
 
-<a href="https://github.com/GebleaAlex/ifc-carbon-viewer">
-  <img src="assets/ifc-carbon-viewer.png" alt="IFC Carbon Viewer: a three-storey building coloured by embodied carbon, with one wall selected and its four material layers listed" width="100%" />
-</a>
-
-### [IFC Carbon Viewer](https://github.com/GebleaAlex/ifc-carbon-viewer)
-
-Open an IFC/BIM model in the browser and see where its embodied carbon is: per element, per material layer, per storey. Colour by material, carbon, class or storey, cut through the building with a section plane, and correct material matches to watch the numbers update.
-
-<p>
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
-  <img src="https://img.shields.io/badge/IfcOpenShell-1F6FEB?style=flat-square" alt="IfcOpenShell" />
-  <img src="https://img.shields.io/badge/Vue%203-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white" alt="Vue 3" />
-  <img src="https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white" alt="Three.js" />
-</p>
-
-<br/>
-
-<a href="https://github.com/GebleaAlex/f1-paddock-stats">
-  <img src="assets/paddock-stats.png" alt="Paddock Stats: two qualifying laps compared, with a track map coloured by the faster driver and the speed, gap and throttle traces" width="100%" />
-</a>
-
-### [F1 Paddock Stats](https://github.com/GebleaAlex/f1-paddock-stats)
-
-Formula 1 statistics from 1950 to today: race stories, tyre strategy with a what-if simulator, telemetry for any two laps, and driver and car ratings across eras. Comes with an MCP server so assistants can query the data.
-
-<p>
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
-  <img src="https://img.shields.io/badge/DuckDB-FFF000?style=flat-square&logo=duckdb&logoColor=black" alt="DuckDB" />
-  <img src="https://img.shields.io/badge/Nuxt-00DC82?style=flat-square&logo=nuxt&logoColor=white" alt="Nuxt" />
-  <img src="https://img.shields.io/badge/ECharts-AA344D?style=flat-square&logo=apacheecharts&logoColor=white" alt="ECharts" />
-</p>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/GebleaAlex/ifc-carbon-viewer"><img src="assets/ifc-carbon-viewer.png" alt="IFC Carbon Viewer: a three-storey building coloured by embodied carbon, with one wall selected and its four material layers listed" width="100%" /></a>
+      <h3><a href="https://github.com/GebleaAlex/ifc-carbon-viewer">IFC Carbon Viewer</a></h3>
+      <p>Open an IFC/BIM model in the browser and see where its embodied carbon is: per element, per material layer, per storey.</p>
+      <p>
+        <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
+        <img src="https://img.shields.io/badge/IfcOpenShell-1F6FEB?style=flat-square" alt="IfcOpenShell" />
+        <img src="https://img.shields.io/badge/Vue%203-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white" alt="Vue 3" />
+        <img src="https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white" alt="Three.js" />
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/GebleaAlex/f1-paddock-stats"><img src="assets/paddock-stats.png" alt="Paddock Stats: two qualifying laps compared, with a track map coloured by the faster driver and the speed, gap and throttle traces" width="100%" /></a>
+      <h3><a href="https://github.com/GebleaAlex/f1-paddock-stats">F1 Paddock Stats</a></h3>
+      <p>Formula 1 statistics from 1950 to today: race stories, tyre strategy, telemetry for any two laps and ratings across eras, with an MCP server for assistants.</p>
+      <p>
+        <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
+        <img src="https://img.shields.io/badge/DuckDB-FFF000?style=flat-square&logo=duckdb&logoColor=black" alt="DuckDB" />
+        <img src="https://img.shields.io/badge/Nuxt-00DC82?style=flat-square&logo=nuxt&logoColor=white" alt="Nuxt" />
+        <img src="https://img.shields.io/badge/ECharts-AA344D?style=flat-square&logo=apacheecharts&logoColor=white" alt="ECharts" />
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/GebleaAlex/rowmatch"><img src="assets/rowmatch.png" alt="rowmatch: three records of one company written three ways, and the evidence in bits for why two of them match" width="100%" /></a>
+      <h3><a href="https://github.com/GebleaAlex/rowmatch">rowmatch</a></h3>
+      <p>Find the rows that describe the same real-world thing. Entity resolution without labelled data, with every decision explained: a Rust engine with a Python package and a command line.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust" />
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+        <img src="https://img.shields.io/badge/PyO3-DEA584?style=flat-square" alt="PyO3" />
+        <img src="https://img.shields.io/badge/CLI-475569?style=flat-square" alt="CLI" />
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/GebleaAlex/metervee"><img src="assets/metervee.png" alt="metervee: a register that wraps, two missing readings and a garbled one, turned into consumption per quarter-hour with a quality and a range for each" width="100%" /></a>
+      <h3><a href="https://github.com/GebleaAlex/metervee">metervee</a></h3>
+      <p>Consumption you can audit, from meter readings you cannot trust: rollovers, resets, gaps and late readings turned into consumption per interval, with a quality flag and bounds on every value.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+        <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust" />
+        <img src="https://img.shields.io/badge/Time%20series-0EA5E9?style=flat-square" alt="Time series" />
+      </p>
+    </td>
+  </tr>
+</table>
 
 <br/>
 
@@ -82,9 +100,9 @@ Mostly **Python** and **TypeScript**, with **Django**, **FastAPI**, **Vue** and 
 <img src="https://skillicons.dev/icons?i=aws,terraform,kubernetes,docker,githubactions,linux,nginx&theme=dark" height="40" alt="AWS, Terraform, Kubernetes, Docker, GitHub Actions, Linux, Nginx" /><br/>
 <sub>EKS · ECR · CloudWatch · Helm · SOPS · Sentry · virtual machines</sub>
 
-**3D & BIM**<br/>
+**3D & visualisation**<br/>
 <img src="https://skillicons.dev/icons?i=threejs&theme=dark" height="40" alt="Three.js" /><br/>
-<sub>IFC · IfcOpenShell · web-ifc · WebGL · LCA data</sub>
+<sub>WebGL · ECharts · IFC · IfcOpenShell · web-ifc</sub>
 
 **AI**<br/>
 <sub>Claude · Claude Code · MCP servers · OpenAI · Ollama and local LLMs · Hugging Face · n8n</sub>
