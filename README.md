@@ -42,6 +42,19 @@ I'm a full-stack software developer and I lead the engineering teams at **[Carbo
       </p>
     </td>
     <td width="50%" valign="top">
+      <a href="https://github.com/GebleaAlex/rowport"><img src="assets/rowport.png" alt="rowport: the review step of an import, with 75 cells that are not an allowed country marked in the grid and one-click fixes for each misspelling" width="100%" /></a>
+      <h3><a href="https://github.com/GebleaAlex/rowport">rowport</a></h3>
+      <p>Spreadsheet imports for your product: users upload a messy CSV or Excel file, match its columns, see every bad cell and why, and fix them in bulk. A Polars engine, an HTTP server and a React widget.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+        <img src="https://img.shields.io/badge/Polars-CD792C?style=flat-square&logo=polars&logoColor=white" alt="Polars" />
+        <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
+        <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <a href="https://github.com/GebleaAlex/f1-paddock-stats"><img src="assets/paddock-stats.png" alt="Paddock Stats: two qualifying laps compared, with a track map coloured by the faster driver and the speed, gap and throttle traces" width="100%" /></a>
       <h3><a href="https://github.com/GebleaAlex/f1-paddock-stats">F1 Paddock Stats</a></h3>
       <p>Formula 1 statistics from 1950 to today: race stories, tyre strategy, telemetry for any two laps and ratings across eras, with an MCP server for assistants.</p>
@@ -52,8 +65,6 @@ I'm a full-stack software developer and I lead the engineering teams at **[Carbo
         <img src="https://img.shields.io/badge/ECharts-AA344D?style=flat-square&logo=apacheecharts&logoColor=white" alt="ECharts" />
       </p>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/GebleaAlex/rowmatch"><img src="assets/rowmatch.png" alt="rowmatch: three records of one company written three ways, and the evidence in bits for why two of them match" width="100%" /></a>
       <h3><a href="https://github.com/GebleaAlex/rowmatch">rowmatch</a></h3>
@@ -65,6 +76,8 @@ I'm a full-stack software developer and I lead the engineering teams at **[Carbo
         <img src="https://img.shields.io/badge/CLI-475569?style=flat-square" alt="CLI" />
       </p>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/GebleaAlex/metervee"><img src="assets/metervee.png" alt="metervee: a register that wraps, two missing readings and a garbled one, turned into consumption per quarter-hour with a quality and a range for each" width="100%" /></a>
       <h3><a href="https://github.com/GebleaAlex/metervee">metervee</a></h3>
@@ -75,6 +88,7 @@ I'm a full-stack software developer and I lead the engineering teams at **[Carbo
         <img src="https://img.shields.io/badge/Time%20series-0EA5E9?style=flat-square" alt="Time series" />
       </p>
     </td>
+    <td width="50%" valign="top"></td>
   </tr>
 </table>
 
