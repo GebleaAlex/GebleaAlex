@@ -33,7 +33,7 @@ I'm a full-stack software developer and I lead the engineering teams at **[Carbo
     <td width="50%" valign="top">
       <a href="https://github.com/GebleaAlex/ifc-carbon-viewer"><img src="assets/ifc-carbon-viewer.png" alt="IFC Carbon Viewer: a three-storey building coloured by embodied carbon, with one wall selected and its four material layers listed" width="100%" /></a>
       <h3><a href="https://github.com/GebleaAlex/ifc-carbon-viewer">IFC Carbon Viewer</a></h3>
-      <p>Open an IFC/BIM model in the browser and see where its embodied carbon is: per element, per material layer, per storey.</p>
+      <p>Open an IFC/BIM model in the browser and see where its embodied carbon is: per element, per material layer, per storey. Colour it by carbon or material, cut sections through it and export the numbers.</p>
       <p>
         <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
         <img src="https://img.shields.io/badge/IfcOpenShell-1F6FEB?style=flat-square" alt="IfcOpenShell" />
