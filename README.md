@@ -68,7 +68,7 @@ I'm a full-stack software developer and I lead the engineering teams at **[Carbo
     <td width="50%" valign="top">
       <a href="https://github.com/GebleaAlex/f1-paddock-stats"><img src="assets/paddock-stats.png" alt="Paddock Stats: two qualifying laps compared, with a track map coloured by the faster driver and the speed, gap and throttle traces" width="100%" /></a>
       <h3><a href="https://github.com/GebleaAlex/f1-paddock-stats">F1 Paddock Stats</a></h3>
-      <p>Formula 1 statistics from 1950 to today: race stories, tyre strategy, telemetry for any two laps and ratings across eras, with an MCP server for assistants.</p>
+      <p>Formula 1 statistics from 1950 to today: race stories lap by lap, tyre strategy and pit stops, telemetry for any two laps side by side, teammate comparisons and driver ratings across eras. Every view is a link, and an MCP server answers assistants.</p>
       <p>
         <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
         <img src="https://img.shields.io/badge/DuckDB-FFF000?style=flat-square&logo=duckdb&logoColor=black" alt="DuckDB" />
